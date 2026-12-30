@@ -4,7 +4,7 @@ A lightweight, from-scratch **AT-Command Parser** written in C. This project rea
 
 ---
 
-## How It Works (The Big Picture)
+## How It Works 
 
 1. **Mock UART Stream (The Sender):** Sends raw command text one character at a time (`'A'`, `'T'`, `'+'`, `'L'`, `'E'`, `'D'`, `'='`, `'1'`, `'\r'`, `'\n'`).
 2. **Circular Buffer (Short-Term Memory):** Catches every incoming letter so nothing gets lost even when data arrives in bursts or wraps around the buffer.
