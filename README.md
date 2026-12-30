@@ -38,10 +38,6 @@ Every valid command starts with `AT`, ends with `\r\n`, and matches one of four 
 * **Pointer Arithmetic:** Walking strings with `char *` pointers to split command names and arguments without using `strtok()`.
 * **Circular Buffer Integration:** Safely pushing and popping bytes between a ring buffer and a linear line buffer.
 * **Structs & Function Pointers (`typedef`):** Mapping command strings to callback functions inside a reusable `at_command_t` lookup table instead of long `if / else` chains.
-* **Edge-Case Handling:**
-  * Buffer-full draining while receiving continuous data streams.
-  * Split/incomplete commands arriving in separate chunks without `\r\n`.
-  * Syntax validation for missing command names or invalid trailing characters.
 * **Multi-File Structure:** Separating headers (`.h`), core implementation (`.c`), and test runners cleanly.
 
 ---
